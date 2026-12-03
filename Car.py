@@ -50,7 +50,7 @@ class Engine:
 
 
 class Driver:
-    """Represents an independent driver who can operate a car.
+    """Represents an independent driver who can operate a car.  
 
     Attributes:
         name: The driver's name.
